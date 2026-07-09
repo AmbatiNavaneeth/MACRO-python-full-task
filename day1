@@ -1,1 +1,194 @@
 
+
+
+1. Forms
+A form is an HTML element used to collect user input like names, email addresses, passwords, or any other data and send it to a server.
+Examples:
+Login page, Registration page, Contact form, Survey, Payment form
+<form>
+.....
+</form>
+
+Common Input Types
+Type	    Purpose
+text	    Name, city
+email	   Email address
+password	Password
+number	  Numeric values
+tel	       Phone number
+date	    Date picker
+radio   	Select one option
+checkbox	Select multiple options
+file	    Upload files
+submit	  Submit the form
+<form>
+    <label>Name</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <button type="submit">Submit</button>
+</form>
+
+Important Attributes
+required - Makes the field mandatory.
+<input type="text" required>
+
+placeholder - Shows hint text.
+<input type="text" placeholder="Enter your name">
+
+value - Sets a default value.
+<input type="text" value="Nav">
+
+readonly - User cannot edit the value.
+<input type="text" value="Admin" readonly>
+
+disabled - Input is disabled and is not submitted with the form.
+<input type="text" disabled>
+
+maxlength - Limits the number of characters.
+<input type="text" maxlength="20">
+
+min and max - For numeric or date inputs.
+<input type="number" min="1" max="100">
+
+Radio (user can choose one option):
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+Checkbox (user can choose many options):
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+
+GET vs POST
+GET <form method="GET">
+Data is appended to the URL.
+Suitable for searches.
+Less secure.
+
+POST -<form method="POST">
+Data is sent in the request body.
+Better for passwords and registrations.
+More secure than GET because the data isn't exposed in the URL (though HTTPS is still needed for security).
+
+
+2. i-frame[Inline Frame] (<iframe>) 
+An i-frame is an HTML element used to embed another webpage or external content inside the current webpage.
+You can embed: Another website Google Maps YouTube videos PDFs Forms Dashboards
+
+<iframe 
+    src="https://example.com"> (src-Specifies the URL to display.)
+    width="600"  (Sets the width of the iframe)
+    height="400"  (Sets the height of the iframe)
+    tittle="Example website"  (Provides a description for accessibility)
+    loading="lazy" or "eager"  (Controls when the iframe loads.) lazy → Loads only when the iframe is about to enter the viewport.eager → Loads immediately.
+    allowfullscreen>  (Allows fullscreen mode-commonly used for videos)
+</iframe>
+
+embedding a youtube video
+<iframe
+  src="https://www.youtube.com/embed/VIDEO_ID"
+  width="200"
+  height="100"
+  title="youtube video"
+  allowscreen>
+</iframe>
+
+Why do some websites not open inside an i-frame?
+For security reasons, many websites prevent embedding using headers such as X-Frame-Options or Content-Security-Policy.
+
+
+Multimedia in HTML
+Multimedia means using different types of content like images, audio and videos on a webpage. 
+HTML allows us to add multimedia so that websites can be more interactive and engaging.
+Types of Multimedia in HTML
+Images (<img>)
+Audio (<audio>)
+Video (<video>)
+
+1. Adding Images in HTML
+We use the <img> tag to add images to a webpage.
+Syntax:
+<img src="image.jpg" alt="Description of Image" width="300" height="200">
+
+2. Adding Audio in HTML
+We use the <audio> tag to add sound/music to a webpage.
+Syntax:
+<audio controls>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<audio controls> → Adds play, pause, and volume buttons.
+<source src="music.mp3" type="audio/mpeg"> → Provides the file and format.
+The text inside the <audio> tag will show if the browser doesn’t support audio.
+
+3. Adding Video in HTML
+We use the <video> tag to add videos to a webpage.
+Syntax:
+<video width="500" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+Explanation:
+<video width="500" controls> → Adds a video player with controls.
+<source src="video.mp4" type="video/mp4"> → Specifies the video file and format.
+
+controls - autoplay loop muted width height
+
+
+CSS Positioning (static, relative, absolute, fixed, sticky)
+CSS positioning determines how an element is placed on a webpage. 
+--Why Use position?--
+To move elements from their default flow.
+To create overlapping effects.
+To make elements stick, float, or stay fixed in the viewport.
+To control layout precisely, especially in modern designs.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
