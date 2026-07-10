@@ -272,8 +272,25 @@ selector{
     property: value;
 }
 
+1. Simple Selectors - class,id,universal,group
+These directly target elements based on their name, class, or ID.
+2. Combinator Selectors - descendant, child, adjacent sibling, general sibling
+Used to define relationships between elements.
+3. Attribute Selectors
+Target elements with specific attributes.
+4. Pseudo-class Selectors
+Apply styles to elements based on state or position
+5.Pseudo-element Selectors
+Style specific parts of elements.
 
 
+
+Selector Type	            Purpose	                               Example
+Simple Selector	      Selects elements directly	                h1, .box, #title
+Combinator Selector	 Selects elements based on relationships	div > p, h1 + p
+Attribute Selector	Selects by attribute	                   input[type="email"]
+Pseudo-Class	     Selects based on state	                    :hover, :focus
+Pseudo-Element	      Selects part of an element	           ::first-letter, ::before
 
 
 
