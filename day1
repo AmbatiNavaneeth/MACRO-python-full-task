@@ -1,4 +1,12 @@
-
+Day 1: Forms, i‑frames, Audio & Video Tags, CSS Positioning, Selectors, Z‑index, Flexbox & Grid – Task + Output‑Oriented UI
+Forms
+i-frames
+Audio & Video Tags
+CSS Positioning (static, relative, absolute, fixed, sticky)
+Selectors (element, class, id, attribute)
+z-index
+Flexbox
+Grid
 
 
 1. Forms
@@ -21,6 +29,7 @@ radio   	Select one option
 checkbox	Select multiple options
 file	    Upload files
 submit	  Submit the form
+
 <form>
     <label>Name</label>
     <input type="text" required>
@@ -147,14 +156,85 @@ To make elements stick, float, or stay fixed in the viewport.
 To control layout precisely, especially in modern designs.
 
 
+What is a Table in HTML?
+An HTML table is used to display data in rows and columns.
+   
+<table>	Creates a table
+<tr>	Table Row
+<th>	Table Header Cell (bold & centered by default)
+<td>	Table Data Cell
+Example 1: Student Table
+<table border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Course</th>
+    </tr>
+
+    <tr>
+        <td>101</td>
+        <td>Nav</td>
+        <td>Python</td>
+    </tr>
+
+    <tr>
+        <td>102</td>
+        <td>John</td>
+        <td>Java</td>
+    </tr>
+
+</table>
+
+Output
+ID	Name	Course
+101	Nav	Python
+102	John	Java
+
+Attributes in tables
+Rowspan - Merging more than one row
+Colspan - Merging more than one column
+Cellpadding - Space around the content
+Cellspacing - Space between the cells
+Border - Outline for the Cells/Table
+
+Meta tags
+Meta tags are HTML tags that provide information (metadata) about a webpage. 
+They are placed inside the <head> section of an HTML document.
+Metadata means "data about data." It describes the webpage but is not displayed on the webpage.
+
+<meta attribute="value">
 
 
+semantic tags - (The word semantic means "having meaning.")
+Semantic tags are HTML tags that clearly describe the meaning and purpose of the content they contain.
+improves readibility,accesibility
+Common Semantic Tags
+Tag	Purpose
+<header>	Defines the header of a page or section
+<nav>	Defines navigation links
+<main>	Represents the main content of the page
+<section>	Groups related content
+<article>	Represents independent content (blog, news, article)
+<aside>	Sidebar or related content
+<footer>	Defines the footer of a page or section
+<figure>	Groups media such as images or diagrams
+<figcaption>	Caption for a figure
+<details>	Expandable content
+<summary>	Heading for <details>
+<time>	Represents a date or time
 
+Non semantictags
+Non-semantic tags do not describe the meaning of their content. They are mainly used for grouping elements or applying styles and scripts.
+In HTML, <div> and <span> are generic container tags used to group elements together so you can style them with CSS or manipulate them with JavaScript
 
+A <div> (short for division) is a block-level container.
+Behavior: It acts like a building block. It automatically starts on a new line and stretches sideways to take up the full 100% width available to it.
+Best used for: Creating large layout sections, grouping paragraphs, wrapping sidebars, or building container boxes.
 
-
-
-
+A <span> is an inline container.
+Behavior: It does not start on a new line. It only wraps around a specific piece of content (like a few words inside a paragraph) and takes up only as much width as that content needs.
+Best used for: Styling a small, specific piece of text inside a larger block of text without breaking the sentence flow
 
 
 
