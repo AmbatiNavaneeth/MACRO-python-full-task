@@ -1,0 +1,172 @@
+Display Properties
+The display property controls how an HTML element is displayed on the webpage.
+1)display: block
+A block element:
+Starts on a new line.
+Takes the full width available.
+Width and height can be changed.
+Examples:<div>, <h1>, <p>
+  
+HTML
+<div class="box">One</div>
+<div class="box">Two</div>
+CSS
+.box{
+    display:block;
+    background:red;
+}
+
+2. display: inline
+Stay on the same line.
+Width and height cannot be changed.
+Only take the required space.
+
+Examples <span> <a> <strong>
+HTML
+<span>HTML</span>
+<span>CSS</span>
+<span>JS</span>
+CSS
+span{
+    display:inline;
+    background:yellow;
+}
+
+Output
+HTML CSS JS(All appear on one line.)
+
+3. display: inline-block
+Combination of block and inline.
+Appears on the same line.
+Width and height work.
+CSS
+.box{
+    display:inline-block;
+    width:100px;
+    height:100px;
+    background:blue;
+}
+
+Output
+[Box1] [Box2] [Box3]
+  
+4. display: none
+Completely hides an element.
+
+h1{
+    display:none;
+}
+
+Output
+The heading is not visible.
+
+
+2. CSS Keyframes (@keyframes)
+CSS Keyframes are used to create animations without using JavaScript.
+Instead of changing a property instantly, CSS changes it gradually over time.
+Where do we use Keyframes?
+Button to bounce
+Text to fade in
+Image to rotate
+Box to move
+Loading spinner
+
+Syntax
+@keyframes animation-name {
+}
+
+Example 1: Change Color
+HTML
+<div class="box"></div>
+
+CSS
+.box{
+    width:100px;
+    height:100px;
+    background:red;
+    animation:changeColor 3s;
+}
+
+@keyframes changeColor{
+    from{
+        background:red;
+    }
+    to{
+        background:blue;
+    }
+}
+
+Output
+Initially
+🟥
+↓
+After 3 seconds
+🟦
+
+Property	Purpose
+@keyframes	                   Defines animation steps
+animation-name	                 Animation to use
+animation-duration	            How long it runs
+animation-delay	                 Wait before starting
+animation-iteration-count	       Number of repetitions
+animation-direction	             Forward, reverse, alternate
+animation-timing-function	         Speed curve
+animation-fill-mode	            Keeps final state
+animation	               Shorthand for all animation properties
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
