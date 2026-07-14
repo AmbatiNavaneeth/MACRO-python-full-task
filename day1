@@ -293,14 +293,43 @@ Pseudo-Class	     Selects based on state	                    :hover, :focus
 Pseudo-Element	      Selects part of an element	           ::first-letter, ::before
 
 
+6. CSS z-index
+The z-index property controls the stacking order (layer order) of overlapping HTML elements.
+Think of it as arranging papers on a table - The paper on top is visible, The paper underneath is hidden.
+Similarly, when HTML elements overlap, z-index decides which element appears in front.
+Common examples:
+Navigation bars
+Popup windows
+
+Syntax
+selector{
+    z-index:value;
+}
+Example
+.box1{
+    z-index:1;
+}
+.box2{
+    z-index:2;
+}
+Since 2 > 1, box2 appears above box1.
 
 
+CSS Flexbox
+Flexbox (Flexible Box Layout) is a CSS layout model used to arrange, align, and distribute elements efficiently inside a container.
+It is mainly used for creating one-dimensional layouts, meaning it arranges items in either:
+A row (horizontal)
+A column (vertical)
 
-
-
-
-
-
+8. CSS Grid
+CSS Grid is a CSS layout system used to create two-dimensional layouts.
+Unlike Flexbox, which works in one direction (row or column), Grid works in both rows and columns simultaneously.
+It is ideal for building:
+Web page layouts
+Dashboards
+Image galleries
+Product grids
+Admin panels
 
 
 
