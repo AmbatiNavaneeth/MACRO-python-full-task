@@ -115,19 +115,58 @@ animation-fill-mode	            Keeps final state
 animation	               Shorthand for all animation properties
 
 
+JS Runtime environmnet
+A JavaScript Runtime Environment is the environment in which JavaScript code is executed.
+Your JavaScript Code
+        ↓
+JavaScript Runtime Environment
+        ↓
+JavaScript Engine executes the code
+        ↓
+Output
+
+1. Browser Runtime Environment
+When you run JavaScript inside Chrome, Firefox, Edge, etc., the browser provides the runtime environment.
+
+document.getElementById("heading");
+Here, document is provided by the browser environment.
+It gives additional features such as js engine, Dom, Bom, eventloop, web api's
+
+2. Node.js Runtime Environment
+JavaScript can also run outside the browser using environments such as Node.js.
+
+console.log("Hello World");
+Node.js provides different features, such as:
+V8 JavaScript Engine, Networking, HTTP, event loop
 
 
+HOISTING
+Hoisting is JavaScript's behavior where variable and function declarations are processed before the code is executed.
+
+Temporal Dead Zone
+The Temporal Dead Zone is the period between entering a scope and the point where a let or const variable is declared, during which the variable cannot be accessed.
+
+DOM-document object model
+DOM (Document Object Model) is a programming interface that represents an HTML document as a tree of objects, allowing JavaScript to access, modify, add, or remove HTML elements and their content.
+DOM manipulation 
+is the process of using JavaScript to dynamically access and modify the HTML document through the DOM (Document Object Model).
 
 
+BOM
+It allows JavaScript to interact with the browser itself, rather than the webpage content.
 
 
+Currying
+Converting a function that takes multiple arguments into a sequence of functions, where each function takes one argument.
+Higher reusability: Create specialized variations of a function easily.
 
-
-
-
-
-
-
+function add(a) {
+    return function (b) {
+        return a + b;
+    };
+}
+let result = add(10)(20);
+console.log(result);
 
 
 
