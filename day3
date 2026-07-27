@@ -1,0 +1,349 @@
+const greet=()=>{
+  console.log("hello")
+}
+setTimeout(greet,2000)
+
+
+//Callback
+function greet(name,callback){
+  console.log("hello",name)
+  callback()
+}
+function message(){
+  console.log("namste js")
+}
+greet("nav",message)
+
+
+//Hof
+// 1. .map() 
+// Transforms every single element and returns a brand-new array.
+const numbers =[1,2,3,4]
+const tripled = numbers.map(num => num * 3)
+console.log(tripled);
+
+
+// 2. .filter()
+// Returns a new array containing only elements that return true for the condition.
+const scores =[80,92,70,55,49]
+const passingScores = scores.filter(score => score >= 60);
+console.log(passingScores); // Output: [80, 92, 70]
+
+
+// 3. .reduce()
+// Combines all elements into a single accumulated value (e.g., total sum).
+const expenses =[20,20,20,20]
+const totalCost = expenses.reduce((accumulator, current) => accumulator + current, 0);
+console.log(totalCost); // Output: 80
+
+
+// 4. .forEach()
+// Executes a function once for each element. Does not return a new array.
+const fruits = ["apple", "banana", "mango"];
+fruits.forEach(fruit => console.log(`   I love ${fruit}s!`));
+
+
+// 5. .find()
+// Searches the array and returns the very first element that satisfies the condition.
+const users = [{ id: 1, name: "Alice" }, { id: 2, name: "Bob" }];
+const foundUser = users.find(u => u.id === 2);
+console.log("5. .find() output:", foundUser); // Output: { id: 2, name: "Bob" }
+
+
+// 6. .some() and .every()
+// .some() checks if at least one item matches. .every() checks if all items match.
+const ages =;
+const hasAdults = ages.some(age => age >= 18);
+const allAdults = ages.every(age => age >= 18);
+console.log(hasAdults); // Output: true
+console.log(allAdults); // Output: false
+
+
+// 7. setTimeout()
+// Runs a function once after a specified delay (in milliseconds).
+const greet = () => console.log("Hello after 2 seconds!");
+setTimeout(greet, 2000); 
+
+
+// 8. setInterval()
+// Runs a function repeatedly at a fixed interval.
+let count = 0;
+const intervalId = setInterval(() => {
+count++;
+console.log(`Tick counter at ${count}`);
+if (count === 3) {
+  clearInterval(intervalId);
+  console.log("setInterval stopped successfully.");
+}
+}, 1000);
+
+
+addEventListener()
+const submitBtn = document.querySelector("#submit-button");
+const handleButtonClick = () => {
+console.log("Button clicked!");
+};
+submitBtn.addEventListener("click", handleButtonClick);
+
+
+
+//PROMISE
+// let prom=new Promise((resolve,reject)=>{
+  let success=true
+  if (success){
+      resolve("Task completed")
+  }else{
+      reject("Task Failed")
+  }
+prom
+  .then((result)=>{
+      console.log(result) 
+  })  
+  .catch((error)=>{
+      console.log(error)
+  })
+
+
+//Promise chaining
+Promise.resolve(10)
+  .then((num) => {
+      return num * 2;
+  })
+  .then((num) => {
+      return num + 5;
+  })
+  .then((result) => {
+      console.log(result);
+  })
+  .catch((error) => {
+      console.log(error);
+  });
+
+
+API Calling (GET, POST, PUT, DELETE using fetch)
+
+Array Methods (map, filter, reduce, forEach, etc.)
+6. Array Methods
+let numbers = [1, 2, 3, 4, 5];
+
+forEach()-Used to execute a function for every element.
+
+let numbers = [1, 2, 3];
+numbers.forEach((num) => {
+    console.log(num);
+});
+Output:
+1
+2
+3
+  
+map()-Used to create a new array by modifying every element.
+
+let numbers = [1, 2, 3];
+let result = numbers.map((num) => {
+    return num * 2;
+});
+console.log(result);
+
+Output:
+[2, 4, 6]
+
+Think:
+
+[1, 2, 3]
+    ↓ map × 2
+[2, 4, 6]
+
+filter()-Used to select elements based on a condition.
+
+let numbers = [1, 2, 3, 4, 5];
+let result = numbers.filter((num) => {
+    return num > 2;
+});
+console.log(result);
+
+Output:
+[3, 4, 5]
+
+reduce()-Used to reduce an array to a single value.
+
+Example: Find the sum.
+
+let numbers = [10, 20, 30];
+let total = numbers.reduce((sum, num) => {
+    return sum + num;
+}, 0);
+console.log(total);
+
+Output:
+60
+Simple understanding:
+0 + 10 = 10
+10 + 20 = 30
+30 + 30 = 60
+
+find()-Returns the first element that matches a condition.
+
+let numbers = [10, 20, 30, 40];
+let result = numbers.find((num) => {
+    return num > 20;
+});
+console.log(result);
+
+Output:
+30
+
+some()-Checks if at least one element satisfies a condition.
+
+let numbers = [1, 2, 3, 4]
+let result = numbers.some((num) => {
+    return num > 3
+})
+console.log(result);
+
+Output:
+true
+  
+every()-Checks if all elements satisfy a condition.
+
+let numbers = [2, 4, 6, 8];
+let result = numbers.every((num) => {
+    return num % 2 === 0;
+});
+console.log(result);
+
+Output:
+true
+
+7. String Methods
+let text = "JavaScript is Easy";
+
+split()-Converts a string into an array.
+
+let text = "JavaScript is Easy";
+let result = text.split(" ");
+console.log(result);
+Output:
+["JavaScript", "is", "Easy"]
+
+slice()-Extracts part of a string.
+
+let text = "JavaScript";
+console.log(text.slice(0, 4));
+Output:
+Java
+
+substring()-Also extracts part of a string.
+
+let text = "JavaScript";
+console.log(text.substring(4, 10));
+Output:
+Script
+
+includes()
+Checks whether a string contains something.
+
+let text = "I am learning JavaScript";
+console.log(text.includes("JavaScript"));
+Output:
+true
+
+toUpperCase()
+let text = "hello";
+console.log(text.toUpperCase());
+Output:
+HELLO
+
+toLowerCase()
+let text = "HELLO";
+console.log(text.toLowerCase());
+
+Output:
+hello
+
+trim()-Removes spaces from the beginning and end.
+
+let text = "   Hello   ";
+console.log(text.trim());
+Output:
+Hello
+
+8. Object Methods
+let student = {
+    name: "Nav",
+    age: 22,
+    course: "JavaScript"
+};
+
+Object.keys()-Returns all keys.
+
+console.log(Object.keys(student));
+Output:
+["name", "age", "course"]
+
+Object.values()-Returns all values.
+
+console.log(Object.values(student));
+Output:
+["Nav", 22, "JavaScript"]
+
+Object.entries()-Returns key-value pairs.
+
+console.log(Object.entries(student));
+Output:
+[
+    ["name", "Nav"],
+    ["age", 22],
+    ["course", "JavaScript"]
+]
+
+hasOwnProperty()-Checks if an object contains a particular property.
+
+console.log(student.hasOwnProperty("name"));
+Output:
+true
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
